@@ -1,0 +1,67 @@
+@media (width <= 61em) {
+  #app {
+    display: flex;
+    flex-direction: column-reverse;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+
+    overflow: unset;
+  }
+
+  main {
+    overflow: unset;
+    padding: 1.5rem;
+  }
+
+  body {
+    overflow: unset;
+  }
+
+  .flex {
+    flex-direction: column;
+  }
+
+  .aside-container {
+    & header h2,
+    header p {
+      display: none;
+    }
+
+    & > img {
+      margin-top: 0;
+    }
+
+    & header {
+      display: flex;
+      justify-content: center;
+    }
+  }
+
+  aside {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+    & .aside-container {
+      & > img {
+        margin-top: 0.75rem;
+      }
+    }
+  }
+
+  button {
+    text-align: center;
+    box-sizing: border-box;
+
+    &.btn-secondary {
+      margin-left: 0;
+    }
+  }
+
+  .actions-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+}
